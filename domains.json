@@ -1,8 +1,10 @@
 {
   "appId": 335,
   "domains": [
-    "https://panel.lynx-panel.com"
+    "https://api.lynx-panel.com",
+    "https://edge-relay-cf7.pages.dev",
+    "d3f8kn7s0pfyc9.cloudfront.net"
   ],
   "healthPath": "/api/v1/health",
-  "updatedAt": "2026-12-26T12:00:19Z"
+  "updatedAt": "2026-12-26T12:17:44Z"
 }
